@@ -11,3 +11,6 @@ Try this if you have dependency permission error:
 For help use `--help` option.
 
 You can use it on root command (`ng-afelio --help`) and on sub commands (`ng-afelio new --help`).
+
+# Content
+* [Create new project](https://github.com/gilsdav/ng-afelio/wiki/Create-new-project-(ng-afelio-new))
