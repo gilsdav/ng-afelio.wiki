@@ -12,5 +12,6 @@ For help use `--help` option.
 
 You can use it on root command (`ng-afelio --help`) and on sub commands (`ng-afelio new --help`).
 
-# Content
+## Content
 * [Create new project](https://github.com/gilsdav/ng-afelio/wiki/Create-new-project-(ng-afelio-new))
+* [Serve site](https://github.com/gilsdav/ng-afelio/wiki/Serve-site-(ng-afelio-serve,-uiServe,-start))
