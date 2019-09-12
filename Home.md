@@ -1,1 +1,13 @@
 Welcome to the ng-afelio wiki!
+
+# Installation
+`npm install -g ng-afelio`
+
+Try this if you have dependency permission error:
+
+`npm install -g ng-afelio --unsafe-perm=true`
+
+# Usage
+For help use `--help` option.
+
+You can use it on root command (`ng-afelio --help`) and on sub commands (`ng-afelio new --help`).
