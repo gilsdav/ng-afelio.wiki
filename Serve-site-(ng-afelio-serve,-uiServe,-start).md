@@ -1,8 +1,8 @@
 3 commands allow you to start projects:
-* `serve`: run basic dev server
-* `uiServe`: run UI Kit server
-* `start`: run dev and UI Kit servers
-
+* `serve`: run basic dev server (`ng-afelio serve`)
+* `uiServe`: run UI Kit server (`ng-afelio uiServe`)
+* `start`: run dev and UI Kit servers (`ng-afelio start`)
+ 
 ## Options
 
 ### serve
