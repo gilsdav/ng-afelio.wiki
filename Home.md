@@ -7,6 +7,10 @@ Try this if you have dependency permission error:
 
 `npm install -g ng-afelio --unsafe-perm=true`
 
+Try this command if you have macos permission error:
+
+`sudo npm install -g ng-afelio --unsafe-perm=true`
+
 # Usage
 For help use `--help` option.
 
