@@ -22,3 +22,4 @@ You can use it on root command (`ng-afelio --help`) and on sub commands (`ng-afe
 * [Build application](https://github.com/gilsdav/ng-afelio/wiki/Build-Package-application-(ng-afelio-build))
 * [UI Kit](https://github.com/gilsdav/ng-afelio/wiki/UI-Kit)
 * [Mocking](https://github.com/gilsdav/ng-afelio/wiki/Mocking)
+* [Swagger / Open-API](https://github.com/gilsdav/ng-afelio/wiki/Swagger---Open-API-(ng-afelio-api))
