@@ -1,5 +1,7 @@
 Welcome to the ng-afelio wiki!
 
+[Release notes](https://github.com/gilsdav/ng-afelio/releases)
+
 # Installation
 `npm install -g ng-afelio`
 
