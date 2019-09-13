@@ -2,7 +2,7 @@ Basic command:
 
 `ng-afelio new [type] [name]`
 
-Angular CLI types are available.
+[Angular CLI schematics](https://github.com/angular/angular-cli/wiki/generate) are available.
 
 ## Exceptions
 * `module`
