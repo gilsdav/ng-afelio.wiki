@@ -16,3 +16,4 @@ You can use it on root command (`ng-afelio --help`) and on sub commands (`ng-afe
 * [Create new project](https://github.com/gilsdav/ng-afelio/wiki/Create-new-project-(ng-afelio-new))
 * [Serve site](https://github.com/gilsdav/ng-afelio/wiki/Serve-site-(ng-afelio-serve,-uiServe,-start))
 * [Build application](https://github.com/gilsdav/ng-afelio/wiki/Build-Package-application-(ng-afelio-build))
+* [UI Kit](https://github.com/gilsdav/ng-afelio/wiki/UI-Kit)
