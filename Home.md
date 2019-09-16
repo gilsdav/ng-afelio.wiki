@@ -23,6 +23,9 @@ For help use `--help` option.
 
 You can use it on root command (`ng-afelio --help`) and on sub commands (`ng-afelio new --help`).
 
+You can use Angular CLI options in all overriden commands using `--ng="..."`.
+You muse use the full option name and `=` char if the option has value. (Example: `ng afelio serve --ng="-open --host=myhostname.com"`)
+
 ## Content
 * [Create new project](https://github.com/gilsdav/ng-afelio/wiki/Create-new-project-(ng-afelio-new))
 * [Serve site](https://github.com/gilsdav/ng-afelio/wiki/Serve-site-(ng-afelio-serve,-uiServe,-start))
