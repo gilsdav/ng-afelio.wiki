@@ -13,6 +13,11 @@ Try this command if you have macos permission error:
 
 `sudo npm install -g ng-afelio --unsafe-perm=true`
 
+## Update
+
+* By project: `npm install --save-dev ng-afelio@latest`
+* Global instance: `npm install -g ng-afelio@latest`
+
 # Usage
 For help use `--help` option.
 
