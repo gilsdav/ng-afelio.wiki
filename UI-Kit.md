@@ -1,4 +1,4 @@
-This page will help you if you didn't use the `--skip-ui-kit` option when you created project.
+This page will help you if you didn't use the `--ui-kit=none` option when you created project.
 
 ## Commands
 * `npm run style` or `ng-afelio style`
