@@ -3,4 +3,4 @@ Basic command:
 `ng-afelio new`
 
 Options:
-* `--skip-ui-kit` : do not generate UI Kit project
+* `--ui-kit` : choose UI-Kit to use (available options: `afelio`, `bootstrap`, `none`)
