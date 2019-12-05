@@ -8,3 +8,4 @@ Options:
 * `--api-key`: api key to have access to private/secure swagger file
 * `--regenerate`: regenerate instead of generate an api using "name"
 * `--extract`: save a json file in "assets" folder _(already done on `--api-key` usage)_
+* `--proxy`: proxy path configuration to get swagger file
