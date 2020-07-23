@@ -23,6 +23,7 @@ It will:
         name: string; // reference to "environment.ts" name (example: "getPets")
         response: (request: HttpRequest<any>, matches?: string[]) => Observable<HttpResponse<any>> | HttpResponse<any>;
         delay?: number;
+        checkQueryParams?: boolean;
     }
 
     ```
