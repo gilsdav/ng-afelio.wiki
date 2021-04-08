@@ -8,10 +8,10 @@ In `style` section of ng-afelio configuration file `ng-afelio.json` you have two
 * `styleUtils` variable/mixin/function file
   * `enable`: put to false if you don't need a this file into your main project
   * `input`: input file to generate the variable file *(relative to `{baseInputDirectory}/src`)*
-  * `output`: output file *(relative to `/styles`)*
+  * `output`: output file *(relative to `{baseInputDirectory}`)*
 * `files` liste of compiled files from UI Kit
   * `input`: input index file to compile *(relative to `{baseInputDirectory}/src`)*
-  * `output`: output file *(relative to `/styles`)*
+  * `output`: output file *(relative to `{baseInputDirectory}`)*
   * `global`: automatically add it into global style file `/src/styles.scss`
 
 You can find these more advanced configuration too (in `style` section):
