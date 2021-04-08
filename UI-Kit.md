@@ -15,10 +15,10 @@ In `style` section of ng-afelio configuration file `ng-afelio.json` you have two
   * `global`: automatically add it into global style file `/src/styles.scss`
 
 You can find these more advanced configuration too (in `style` section):
-* `baseInputDirectory`: input directory *(relative to the `ng-afelio.json` and `/src` is automatically added at the end)*
-* `baseOutputDirectory`: output directory *(relative to `baseInputDirectory`)*
-* `addUiKitAssets`: must add ui-kit assets to default project
-* `addAngularStyleShortcut`: must add style shortcut to default project to avoid relative imports
+* `baseInputDirectory`: input directory *(relative to the `ng-afelio.json` and `/src` is automatically added at the end)* (**default: "./projects/ui-kit"**)
+* `baseOutputDirectory`: output directory *(relative to `baseInputDirectory`)* (**default: "../../styles"**)
+* `addUiKitAssets`: must add ui-kit assets to default project (**default: true**)
+* `addAngularStyleShortcut`: must add style shortcut to default project to avoid relative imports (**defaul: true**)
 
 ### Example
 ```json
