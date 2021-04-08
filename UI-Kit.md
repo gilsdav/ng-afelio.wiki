@@ -7,17 +7,27 @@ This page will help you if you didn't use the `--ui-kit=none` option when you cr
 In `style` section of ng-afelio configuration file `ng-afelio.json` you have two sub sections:
 * `styleUtils` variable/mixin/function file
   * `enable`: put to false if you don't need a this file into your main project
-  * `input`: input file to generate the variable file *(relative to `/projects/ui-kit/src`)*
+  * `input`: input file to generate the variable file *(relative to `{baseInputDirectory}/src`)*
   * `output`: output file *(relative to `/styles`)*
 * `files` liste of compiled files from UI Kit
-  * `input`: input index file to compile *(relative to `/projects/ui-kit/src`)*
+  * `input`: input index file to compile *(relative to `{baseInputDirectory}/src`)*
   * `output`: output file *(relative to `/styles`)*
   * `global`: automatically add it into global style file `/src/styles.scss`
+
+You can find these more advanced configuration too (in `style` section):
+* `baseInputDirectory`: input directory *(relative to the `ng-afelio.json` and `/src` is automatically added at the end)*
+* `baseOutputDirectory`: output directory *(relative to `baseInputDirectory`)*
+* `addUiKitAssets`: must add ui-kit assets to default project
+* `addAngularStyleShortcut`: must add style shortcut to default project to avoid relative imports
 
 ### Example
 ```json
 {
   "style": {
+    "baseInputDirectory": "./projects/ui-kit",
+    "baseOutputDirectory": "../../styles",
+    "addUiKitAssets": true,
+    "addAngularStyleShortcut": true,
     "styleUtils": {
       "enable": true,
       "input": "styles.scss",
