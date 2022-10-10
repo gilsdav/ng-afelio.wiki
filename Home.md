@@ -29,11 +29,11 @@ You muse use the full option name and `=` char if the option has value. (Example
 ### Plugin
 Tu use a plugin add in your ng-afelio.json file a plugin section:
 
-`
-"plugins": {
+
+    "plugins": {
         "repos": [
             {
-                "name": your_internal_plugin_name,  \n
+                "name": your_internal_plugin_name,  
                 "token": a_gitlab_token,  
                 "type": "gitlab", // not yet github implementation  
                 "url": "http://PROJECT_REPO/api/v4/projects/NAME_SPACE%2FPROJECT_NAME" // ex: "http://gitlab.codefactory1.afelio.be/api/v4/projects/front-libraries%2Fadvanced-search"  
@@ -43,7 +43,7 @@ Tu use a plugin add in your ng-afelio.json file a plugin section:
             }
         ]
     }
-`
+
 ## Content
 * [Create new project](https://github.com/gilsdav/ng-afelio/wiki/Create-new-project-(ng-afelio-new))
 * [Serve site](https://github.com/gilsdav/ng-afelio/wiki/Serve-site-(ng-afelio-serve,-uiServe,-start))
