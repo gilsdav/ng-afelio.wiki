@@ -33,7 +33,7 @@ Tu use a plugin add in your ng-afelio.json file a plugin section:
 "plugins": {
         "repos": [
             {
-                "name": your_internal_plugin_name,  
+                "name": your_internal_plugin_name,  \n
                 "token": a_gitlab_token,  
                 "type": "gitlab", // not yet github implementation  
                 "url": "http://PROJECT_REPO/api/v4/projects/NAME_SPACE%2FPROJECT_NAME" // ex: "http://gitlab.codefactory1.afelio.be/api/v4/projects/front-libraries%2Fadvanced-search"  
