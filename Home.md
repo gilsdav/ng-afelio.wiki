@@ -40,9 +40,7 @@ Tu use a plugin add in your ng-afelio.json file a plugin section:
             }
         ]
     }
-            }
-        ]
-    }
+
 
 ## Content
 * [Create new project](https://github.com/gilsdav/ng-afelio/wiki/Create-new-project-(ng-afelio-new))
